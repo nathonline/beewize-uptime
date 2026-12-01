@@ -8,7 +8,10 @@ ia.beewize.fr
 dataroom.beewize.fr
 support.beewize.fr
 sign.beewize.fr
-creche.beewize.fr
+# Site des crèches : creche.beewize.fr redirige (301) vers www.creches-newbees.fr depuis le 01/12,
+# sans joindre le service ; probe.sh comptant tout 3xx comme sain, on sonde la cible.
+www.creches-newbees.fr
+creches-newbees.fr
 vault.beewize.fr
 # Directory : on vise /health et non la racine — la racine du port console n'est pas
 # une route servie (404 permanent), et probe.sh compte 401 comme sain, donc une route
